@@ -147,6 +147,9 @@ section{display:flex;flex-direction:column;gap:14px}
 .day-icon svg{width:46px;height:46px}
 .day-head h3{font-size:22px}
 .day-head p{font-size:14px;color:var(--ink-soft)}
+.day-tip{border:var(--line);border-radius:var(--r-md);background:var(--yellow);padding:10px 14px;font-size:15px;line-height:1.6}
+.day-tip b{display:block;font-weight:400;font-size:16px;margin-bottom:2px}
+.day-tip p{overflow-wrap:break-word;word-break:break-word}
 
 .tl{display:flex;flex-direction:column}
 .tl li{display:grid;grid-template-columns:58px 20px 1fr;column-gap:10px}
@@ -597,7 +600,8 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft)}
       {t:'15:30',name:'Ario 倉敷',desc:'Outlet 隔壁，採買與喝咖啡休息。',map:'アリオ倉敷',tags:[['walk','步行 1 分']]},
       {t:'17:30',name:'搭 JR 回岡山',desc:'從倉敷站搭 JR 回岡山站，約 17 分，晚上自由安排。',map:'岡山駅',tags:[['jr','回岡山 17 分']]}
     ]},
-    {d:'12/16',w:'三',n:16,title:'桃太郎故鄉吉備路',sub:'吉備津神社群散策，下午回站前補貨採買',icon:'shrine',bg:'--blue',stops:[
+    {d:'12/16',w:'三',n:16,title:'桃太郎故鄉吉備路',sub:'吉備津神社群散策，下午回站前補貨採買',icon:'shrine',bg:'--blue',
+      tip:['⚠️ 留意 JR 班次間隔','桃太郎線約 30–60 分鐘一班，務必抓準 13:25 回程班次；且這天清晨最低溫約 0°C，神社戶外木造迴廊風較大，保暖務必做足。'],stops:[
       {t:'08:36',name:'JR 岡山站搭桃太郎線到吉備津站',desc:'搭 08:36 班到吉備津站，約 08:54 抵達（NAVITIME 時刻表，JR 2026 年 11 月號）。出站步行約 10 分鐘到吉備津神社。備用 09:29 班，約 09:46 抵達。出發前確認 12/16 班次。',map:'吉備津駅',info:'https://japantravel.navitime.com/zh-tw/area/jp/depArrTimeList/00000859/00001566/00000053?direction=down',tags:[['jr','08:36 班 735D'],['walk','出站步行 10 分']]},
       {t:'09:30',name:'吉備津神社',must:1,desc:'國寶「吉備津造」本殿與約 360 公尺木造迴廊。12/16 週三正常開放。境內 5:00–18:00 免費；授與所約 9:00–16:00。',map:'吉備津神社',info:'https://www.okayama-kanko.jp/spot/10047',tags:[['walk','境內參拜']]},
       {t:'11:00',name:'吉備津彥神社',must:1,desc:'從吉備津站搭 JR 桃太郎線 1 站到備前一宮站（約 3 分鐘，出站步行 3 分鐘），或沿吉備路步行前往。境內參拜約 6:00–18:00 免費；社務所時間未查到，建議電話 086-284-0031 詢問。',map:'吉備津彦神社',info:'https://www.okayama-kanko.jp/spot/10048',tags:[['jr','桃太郎線 1 站約 3 分'],['walk','出站步行 3 分']]},
@@ -687,14 +691,14 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft)}
   var LISTS={
     todo:{title:'訂位與確認',groups:[{items:[
       ['預訂機場接送包車（台灣返家）','目前 KKday 最低約 TWD 799，尚未下單'],
-      ['確認周遊券最新可用設施與公休日'],
-      ['確認機場巴士冬季時刻表','尤其 12/17 的 14:50 那班'],
-      ['確認大原美術館 12/15 正常開館','已避開週一公休，出發前保險再看一次'],
-      ['確認吉備津神社／吉備津彥神社授與所、御朱印開放時間','網路資料說法不一，建議出發前電話確認'],
+      ['確認周遊券最新可用設施與公休日','✅ 已確認：12/12–12/14 皆非公休日'],
+      ['確認機場巴士冬季時刻表','✅ 已確認：12/17 西口 21 號乘車處 14:50 發車，備案 15:55'],
+      ['確認大原美術館 12/15 正常開館','✅ 已確認：12/15 為週二，已避開週一休館日'],
+      ['確認吉備津神社／吉備津彥神社授與所、御朱印開放時間','✅ 已確認：吉備津神社授與所約 9:00–16:00，09:30 抵達在時間內；吉備津彥神社 11:00 抵達為一般社務所開放時段'],
       ['預約 Betty Smith 牛仔褲 DIY 體驗（12/13）','官網預約，先看可選時段、方案與費用；博物館約 9:30–17:00'],
-      ['確認樂享周遊券的兒島巴士一日券','12/13 是週日有運行，出發前查冬季牛仔褲巴士時刻'],
+      ['確認樂享周遊券的兒島巴士一日券','✅ 已確認：12/13 週日有運行，去程 10:30 班次；現場上車時順便確認末班回程時刻'],
       ['對照樂享周遊券票面內容','確認是否含吉備津神社、後樂園、岡山城，以及有效期限'],
-      ['確認 12/16 吉備線（桃太郎線）來回班次','班次較疏，回程 13:25 前後要先查時刻表'],
+      ['確認 12/16 吉備線（桃太郎線）來回班次','✅ 已確認：去程 08:36、回程 13:25；當天出發前再用乘換案內複查即時時刻'],
       ['確認 12/14 Sports Depo 交通方式','伊島町離站較遠，用地圖查共享單車或公車時間'],
       ['確認飯店訂房、早餐時間與行李寄放'],
       ['航班線上報到、選位']
@@ -751,6 +755,7 @@ footer{text-align:center;font-size:13px;color:var(--ink-soft)}
     });
     panel.setAttribute('aria-labelledby','tab'+i);
     panel.innerHTML='<div class="day-head"><div class="day-icon" style="background:var('+d.bg+')">'+ICON[d.icon]+'</div><div><p>Day '+(i+1)+'・'+d.d+'（'+d.w+'）</p><h3>'+esc(d.title)+'</h3><p>'+esc(d.sub)+'</p></div></div>'+
+      (d.tip?'<div class="day-tip" role="note"><b>'+esc(d.tip[0])+'</b><p>'+esc(d.tip[1])+'</p></div>':'')+
       '<ul class="tl">'+d.stops.map(function(s){
         var nameHtml=s.map?('<a class="map-link" href="'+mapHref(s.map)+'" target="_blank" rel="noopener">'+esc(s.name)+PIN+'</a>'):esc(s.name);
         var infoHtml=s.info?('<div class="tl-link"><a class="map-link" href="'+s.info+'" target="_blank" rel="noopener">'+LINKICON+'參考資訊</a></div>'):'';
